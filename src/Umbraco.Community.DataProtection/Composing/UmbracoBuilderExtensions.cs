@@ -1,6 +1,7 @@
 using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.DataProtection.KeyManagement;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Options;
 using Umbraco.Cms.Core.DependencyInjection;
 using Umbraco.Cms.Infrastructure.Manifest;
@@ -13,9 +14,11 @@ public static class UmbracoBuilderExtensions
 {
     public static IDataProtectionBuilder AddUmbracoDataProtection(this IUmbracoBuilder builder, string? applicationDiscriminator = null, Action<KeyManagementOptions>? configureOptions = null)
     {
-        builder.Services.AddSingleton<IPackageManifestReader, PackageManifestReader>();
+        applicationDiscriminator ??= builder.Config[Constants.Configuration.ApplicationDiscriminator];
+
+        builder.Services.TryAddSingleton<IPackageManifestReader, PackageManifestReader>();
         builder.PackageMigrationPlans().Add<MigrationPlan>();
-        builder.Services.AddSingleton<UmbracoXmlRepository>();
+        builder.Services.TryAddSingleton<UmbracoXmlRepository>();
         builder.Services.AddSingleton<IConfigureOptions<KeyManagementOptions>>(services =>
         {
             var repository = services.GetRequiredService<UmbracoXmlRepository>();
