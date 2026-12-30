@@ -18,6 +18,10 @@ jobs:
         with:
           project-name: Umbraco.Community.DataProtection
           project-path: src/Umbraco.Community.DataProtection/Umbraco.Community.DataProtection.csproj
+      - name: Test
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Test@v17
+        with:
+          solution-path: src/Umbraco.Community.DataProtection.sln
       - name: NuGet login (OIDC → temp API key)
         uses: NuGet/login@v1
         id: login
