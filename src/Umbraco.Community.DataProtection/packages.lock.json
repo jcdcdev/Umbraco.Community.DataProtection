@@ -4,9 +4,9 @@
     "net11.0": {
       "jcdcdev.Umbraco.Core": {
         "type": "Direct",
-        "requested": "[19.0.0, 20.0.0)",
-        "resolved": "19.0.0",
-        "contentHash": "jpzNeMOVv7+nJhTpmnNkhoGrvBTtIiEAiZdzvib5ttQGXpEg1LuULEsE8mlMI/XTyi6eO/pRuSuij59jnKkqvw==",
+        "requested": "[19.0.1, 20.0.0)",
+        "resolved": "19.0.1",
+        "contentHash": "Bqkwna1z68zVcMTlKE1tf3F+U4zeP/Wf8MxIAl0zyyu5eHC+bWajw1dK9b+HUC4vXJI8y8KyGOMm3ubQPOTIvw==",
         "dependencies": {
           "Umbraco.Cms.Web.Common": "[19.0.0, 20.0.0)"
         }
