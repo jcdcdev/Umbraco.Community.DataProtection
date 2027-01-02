@@ -26,8 +26,6 @@ dotnet add package Umbraco.Community.DataProtection
 > This project takes security and support seriously.
 > Please visit the [Security](https://github.com/jcdcdev/Umbraco.Community.DataProtection?tab=security-ov-file) page for more information.
 
-
-
 ## Contributing
 
 Contributions to this package are most welcome! Please visit the [Contributing](https://github.com/jcdcdev/Umbraco.Community.DataProtection/contribute) page.
