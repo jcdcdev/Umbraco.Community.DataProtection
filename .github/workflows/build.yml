@@ -7,7 +7,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build
-        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v18
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v19
         with:
           project-name: Umbraco.Community.DataProtection
           project-path: src/Umbraco.Community.DataProtection/Umbraco.Community.DataProtection.csproj
+      - name: Test
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Test@v19
+        with:
+          solution-path: src/Umbraco.Community.DataProtection.sln
